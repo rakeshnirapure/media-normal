@@ -1,0 +1,56 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+header{
+    background-color: black;
+    color:white;
+    position:sticky;
+    top:0;
+}
+.logo{
+    float: left;
+    font-size: 2rem;
+    padding:1rem 5rem;
+    color:aqua;
+}
+nav{
+    display: flex;
+    justify-content: end;
+}
+nav ul{
+    display: flex;
+    gap:2rem;
+    list-style: none;
+    padding:2rem 5rem;
+}
+nav ul li{
+    cursor: pointer;
+    transition:all 0.5s;
+}
+
+nav ul li:hover{
+    color:aqua;
+    transform: scale(1.01);
+}
+ nav .bars{
+    padding:2rem 4rem;
+    display: none;
+}
+/* section--------------------------- */
+ 
+section{
+    display: flex;
+    padding:1rem 2rem;
+}
+.content h1{
+    font-size: 4rem;
+    padding-bottom:2rem;
+}
+section .content{
+    padding-top:5rem;
+}
+section .img img{
+    width: 100%;
+}
